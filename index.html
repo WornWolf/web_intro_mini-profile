@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BornToDev Course</title>
+    <style>
+      body {
+        background-color: rgb(37, 37, 37);
+        color: white;
+        text-align: center;
+        padding: 10vh;
+      }
+
+      #profile {
+        width: 500px;
+        border-radius: 5px;
+        box-shadow: 0 1px 5px rgb(187, 187, 187);
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(2, 550px);
+        justify-content: center;
+      }
+
+      .box {
+        border: 2px solid rgb(243, 243, 243);
+        border-radius: 3px;
+        width: 500px;
+        height: 300px;
+        padding: 20px;
+      }
+
+      .title {
+        color: rgb(255, 255, 183);
+        text-decoration: underline;
+        text-shadow: 0 -1px 3px rgb(243, 243, 243);
+      }
+
+      .mini-container {
+        display: grid;
+        grid-template-columns: repeat(2, 40%);
+        justify-content: center;
+      }
+
+      .group-skills {
+        text-align: start;
+      }
+
+      .group-skills-title {
+        color: bisque;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="img/mypic.jpg" alt="WornWolf's picture" id="profile" />
+    <h1>Welcome to <span style="color: salmon">WornWolf</span> 's Page!</h1>
+    <div class="container">
+      <!-- // box 1 -->
+      <div class="box">
+        <h2 class="title">Message from Me!</h2>
+        <p>
+          I'm a third-year student in Computer Science! I aim for Software
+          Developer as a Web Dev. I have studying about building the websites
+          and learning some tools such as CSS Framework (Boostrap, Tailwind),
+          Express.js, Node.js, Ejs.js, pug etc. So I created this website for
+          evaluate myself.
+        </p>
+        <img src="img/mari.gif" alt="mari-animated-gif" style="width: 150px" />
+      </div>
+
+      <!-- box 2 -->
+      <div class="box">
+        <h2 class="title">Hard Skills</h2>
+        <div class="mini-container">
+          <div class="group-skills">
+            <p class="group-skills-title">Web Dev</p>
+            <ul>
+              <li>HTML, CSS</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+              <li>Boostrap (Beginner), Tailwind(Rarely used)</li>
+              <li>Express.js (Beginner)Node.js</li>
+            </ul>
+          </div>
+
+          <div class="group-skills">
+            <p class="group-skills-title">Programming Lauguages</p>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
